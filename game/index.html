@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Last Light of Gull Rock</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="stage">
+  <canvas id="game" width="1280" height="720"></canvas>
+
+  <div id="topbar">
+    <div id="title">THE LAST LIGHT OF GULL ROCK</div>
+    <div id="storm" aria-label="storm meter">
+      <span id="storm-label">STORM</span>
+      <div id="storm-track"><div id="storm-fill"></div></div>
+    </div>
+  </div>
+
+  <div id="chips"></div>
+  <div id="cursor-label" hidden></div>
+
+  <div id="dialogue" hidden>
+    <div id="speaker">MARA</div>
+    <div id="dialogue-text"></div>
+    <div id="dialogue-hint">click to continue</div>
+  </div>
+
+  <div id="inventory">
+    <div id="inventory-label">PACK</div>
+    <div id="slots"></div>
+    <div id="inventory-hint">1 / 2 select &middot; Esc deselect</div>
+  </div>
+
+  <div id="banner" hidden>
+    <div id="banner-title"></div>
+    <div id="banner-sub"></div>
+    <div id="banner-hint">press R to play again</div>
+  </div>
+
+  <div id="help">Tab cycles hotspots &middot; Enter uses &middot; R restarts</div>
+</div>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
